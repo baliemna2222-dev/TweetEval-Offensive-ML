@@ -1,5 +1,4 @@
-"""Basic tweet cleaning for the TweetEval Offensive project (Emna's part).
-
+"""
 Design rules (justified in notebooks/02_text_cleaning.ipynb):
   * lowercase, decode HTML entities (&amp; -> &)
   * URLs removed, @mentions replaced by the token "user"
@@ -7,12 +6,11 @@ Design rules (justified in notebooks/02_text_cleaning.ipynb):
   * punctuation / emojis removed, BUT apostrophes inside words (don't, can't)
     and masked-profanity asterisks (f***, sh*t, f**k) are kept; asterisks used as
     emphasis (*inhales*) are removed
-  * stopwords are NOT removed and NO lemmatisation here (Youssef's experiments)
+  * stopwords are NOT removed and NO lemmatisation here 
   * labels and class proportions are never touched
 """
 import html
 import re
-
 import pandas as pd
 
 MENTION_TOKEN = "user"

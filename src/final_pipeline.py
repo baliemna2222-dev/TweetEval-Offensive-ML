@@ -1,7 +1,5 @@
-"""Full text pipeline = Emna's cleaning + Youssef's optional steps, driven by src/config.py.
-
+"""
     raw tweet --clean_text--> text_clean --[stopwords]--[lemmatisation]--> text_final --TF-IDF--> model
-
 Balancing is NOT part of this pipeline: it only happens on the training rows (src/balancing.py).
 """
 from functools import lru_cache

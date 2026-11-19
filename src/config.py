@@ -1,6 +1,5 @@
 """Single source of truth for the modelling choices.
 
-The three DECISION values below come from Youssef's experiments
 (notebooks 03_preprocessing_experiments and 04_class_balance_experiments).
 If the experiments are re-run and the conclusions change, edit them HERE:
 notebooks 05 -> 08 follow automatically.
